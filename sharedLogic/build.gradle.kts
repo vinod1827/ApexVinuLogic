@@ -31,6 +31,8 @@ kotlin {
     }
     sourceSets {
         commonMain.dependencies {
+            api(project(":core:model"))
+            api(project(":core:security"))
             // put your Multiplatform dependencies here
         }
         commonTest.dependencies {
